@@ -1,6 +1,7 @@
 
 // HTTP_COMDlg.cpp : implementation file
 //Hello. This is test edition
+// I add second line
 
 #include "stdafx.h"
 #include "HTTP_COM.h"
